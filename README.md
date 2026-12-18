@@ -51,28 +51,7 @@ I believe good engineering is not just about making things work , it's about mak
 
 ---
 
-## 🚀 Featured Projects
 
-### 1. CleanNav — Event-Driven Robotics Platform
-
-A backend system inspired by intelligent robotic exploration, simulating events from multiple robots through Apache Kafka.
-
-- Designed an event-driven architecture using Spring Boot and Kafka.
-- Used three Kafka topics for telemetry, object detection, and operational events.
-- Implemented event deduplication, retries, and dead-letter handling.
-- Built REST APIs for robot status, telemetry, events, and object tracking.
-
-**Tech:** Java · Spring Boot · Apache Kafka · REST APIs
-
-### 2. DBSynchro — Database Synchronization Platform
-
-A synchronization platform designed to keep Google Sheets and PostgreSQL data in sync.
-
-- Explored bidirectional data synchronization.
-- Integrated Google Sheets API and OAuth 2.0.
-- Used Supabase PostgreSQL and Drizzle ORM.
-
-**Tech:** Next.js · TypeScript · PostgreSQL · Google Sheets API
 ---
 
 ## 🏆 Research & Publications
